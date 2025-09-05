@@ -1,7 +1,7 @@
 proxy-providers:
   ECats:
     type: http
-    url: "https://tinyurl.com/ExperimentCats"
+    url: "https://tinyurl.com/ssbdxconfig"
     interval: 300
     path: ./Cats.yaml
     health-check:
